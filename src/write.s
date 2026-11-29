@@ -1,5 +1,5 @@
-.global writeln
-writeln:
+.global write
+write:
 	stp x29, x30, [sp, #-16]!
 
 	mov x5, x0
