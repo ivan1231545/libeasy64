@@ -1,5 +1,5 @@
 
-# libeasy
+# libeasy64
 A lib to make aarch64 ASM easier.
 
 This is a static library for assembly code.
